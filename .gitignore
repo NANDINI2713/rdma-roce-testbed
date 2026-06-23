@@ -1,0 +1,7 @@
+build/
+venv/
+results/*.log
+__pycache__/
+*.o
+*.pyc
+.env

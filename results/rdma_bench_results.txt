@@ -1,0 +1,18 @@
+=== RDMA/RoCE Testbed Starting ===
+[RDMA] Device opened. QP num: 18
+[RDMA] QP connected (loopback). State: RTS
+[BENCH] Running latency test: 10000 iterations
+
+===== RDMA Benchmark Results =====
+Total Operations : 10000
+Avg Latency      : 26086 ns (26.09 us)
+Throughput       : 0.0000 Gbps
+==================================
+[BENCH] Running throughput test: 10000 iterations
+
+===== RDMA Benchmark Results =====
+Total Operations : 10000
+Avg Latency      : 0 ns (0.00 us)
+Throughput       : 1.3282 Gbps
+==================================
+[RDMA] Resources destroyed.
